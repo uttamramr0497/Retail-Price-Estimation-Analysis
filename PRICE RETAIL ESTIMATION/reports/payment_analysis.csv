@@ -1,0 +1,4 @@
+payment_method,total_orders,total_revenue,average_order_value
+Cash on Delivery,374,274375.64,733.6247058823529
+Bank Transfer,322,234853.69,729.3592857142858
+Credit Card,304,228097.55,750.3208881578947
